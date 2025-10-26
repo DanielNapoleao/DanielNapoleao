@@ -1,16 +1,58 @@
-## Hi there 👋
+# 👋 Hi, I'm Daniel Napoleão
 
-<!--
-**DanielNapoleao/DanielNapoleao** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Software Engineer in Training | 🤖 AI & Machine Learning Student
 
-Here are some ideas to get you started:
+Focado em construir soluções escaláveis, aprender com projetos reais e evoluir para a área de Engenharia de IA com forte base em desenvolvimento de software.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🚀 Current Focus
+- ✅ Python for Software Development & AI
+- ✅ Git & GitHub for version control and collaboration
+- ✅ Building portfolio projects to grow real skills
+- ✅ Improving English for remote opportunities in the U.S.
+
+---
+
+### 🧠 Learning & Tech Stack
+
+**Core**
+- Python | Git & GitHub | SQL | Linux  
+- Algorithms & Data Structures | Clean Code | OOP
+
+**Artificial Intelligence (in progress)**
+- Machine Learning Basics
+- Data Analysis
+- AI Engineering Path
+
+**Future**
+- Cloud Engineering (AWS)
+- MLOps | DevOps Practices
+- Containers (Docker) | CI/CD
+
+---
+
+### 📌 Portfolio Roadmap (próximos projetos aqui no GitHub)
+✔ To-Do List App (Python + SQLite + Interface)  
+✔ API REST simples (FastAPI ou Flask)  
+✔ Data Analysis Project (Pandas + Visualização)  
+🔜 Machine Learning Mini-Project (Scikit-Learn)  
+🔜 Deployment in the Cloud (Railway/AWS)
+
+---
+
+### 🎯 Career Goal
+Conquistar vaga **100% remota** como Software Engineer e evoluir para **AI Engineer**, contribuindo com empresas internacionais.
+
+---
+
+### 🌎 Languages
+- 🇧🇷 Portuguese — Native  
+- 🇺🇸 English — Learning (professional focus)
+
+---
+
+📬 **Contato**
+**Email:** danielnapoleao1001@gmail.com  
+**GitHub:** *here*  
+
